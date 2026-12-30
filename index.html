@@ -1,476 +1,51 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-</head>
-<!--ERIK DIAS DE SOUZA
-RU: 414884-->
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erik Dias | Portfólio</title>
+<meta name="description" content="Portfólio de Erik Dias: infraestrutura de TI e desenvolvimento de software. Projetos, estudos e contato.">
+<meta property="og:title" content="Erik Dias | Portfólio"><meta property="og:description" content="Portfólio de Erik Dias: infraestrutura de TI e desenvolvimento de software. Projetos, estudos e contato.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://erikdiass.github.io/Portfolio/">
+<meta property="og:image" content="https://erikdiass.github.io/Portfolio/assets/img/portfolio.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css"></head>
 <body>
-    <header>
-        <h1>Erik <span>Dias</span></h1>
-        <nav>
-            <ul aria-label="Navegação primaria" class="navegacao-primaria">
-                <li><a href="#sobremim">Sobre Mim</a></li>
-                <li><a href="#formacao">Formação</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav> 
-        <i class="fa-solid fa-bars"></i>
-    </header>
-    <section aria-label="curriculo dowload" class="section-div">
-        <div>
-            <h2> Olá! Meu nome é Erik </h2>
-            <h2 class="digitando">Desenvolvedor Python Júnior | Back-end</h2>
+<canvas id="sky" aria-label="Deserto 3D: arraste para olhar, clique para andar"></canvas>
+<div id="veil"></div>
+<nav><span>ED // 2026</span><div><a href="#perfil">PERFIL</a><a href="#projetos">PROJETOS</a><a href="#rede">SKILLS</a><a href="#jornada">JORNADA</a><a href="#contato">CONTATO</a></div></nav>
+<header>
+ <div class="hero"><h1>ERIK<span>DIAS</span></h1><p>INFRAESTRUTURA DE TI - DESENVOLVEDOR</p><h2 class="call">E esse é meu portfólio, onde você verá todos meus <em>projetos e estudos</em> atualizados.</h2><div class="acoes"><a class="btn go" href="#perfil">EMBARCAR ▶</a><a class="btn go" href="curriculo-erik-dias.pdf" download="Curriculo-Erik-Dias.pdf">BAIXAR CURRÍCULO ↓</a></div></div>
+ <div class="hud">SETOR GO-BR<br>HORA LOCAL <b id="clk">--:--</b><br>POSIÇÃO <b id="pos">0 , 0</b><br>VENTO <b id="wind">0</b> km/h<br>ARRASTE · CLIQUE · WASD</div>
+ <div class="term"><span class="bar" onclick="this.parentNode.classList.toggle('min')">TERMINAL // ONLINE  [ – ]</span><div id="term" aria-live="polite"></div>
+  <form><span>&gt;</span><input id="in" autocomplete="off" aria-label="Digite um comando" placeholder="digite aqui"></form>
+  <div class="chips"><button data-c="projetos">PROJETOS</button><button data-c="sobre">SOBRE</button><button data-c="contato">CONTATO</button><button data-c="tempestade">TEMPESTADE</button></div></div>
+</header>
 
-            <p>
-                Olá, sou Erik, desenvolvedor em formação com foco em Python e desenvolvimento Back-end. 
-                Estou construindo minha experiência através de estudos, projetos próprios e desafios práticos, buscando
-                transformar conhecimento em soluções reais.
-            </p>
-            <a href="curriculo-erik-dias.pdf" download>
-                Download CV
-            </a>
-        </div>
-        <img src="Foto Erik.png" alt="minha foto">
-    </section>
-    <!--ERIK DIAS DE SOUZA-->
-    <main>
-        <article aria-label="sobre mim" class="sobre">
-        <div class="sobre_titulo">
-            <h1 id="sobremim">Sobre Mim </h1>
-            <p>Portfolio - Um Pouco Sobre Mim</p>
-            <div aria-label="Ilustração de Botões">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-        <img src="Foto Erik.png" alt="minha foto">
-        <div class ="conteudo">
-            <div class="sobre_texto">
-                <h1>Eu sou o Erik</h1>
+<section id="perfil"><h2>PERFIL</h2><small>// identificação do operador</small>
+<div class="stats"><div class="card"><pre><i>class</i> ErikDias(Desenvolvedor):
+    nivel = <i>"Júnior"</i>
+    foco = [<i>"Desenvolvimento de Software"</i>]
+    origem = <i>"Infraestrutura de TI"</i>
+    base = <i>"Aparecida de Goiânia, GO"</i>
+    ingles = <i>"Intermediário (A1 a B1), em estudo contínuo"</i>
+    objetivo = <i>"Consolidar carreira na área de TI"</i>
 
-<p>
-    Olá, meu nome é Erik. Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong>
-    e estou construindo minha trajetória profissional na área de tecnologia, com foco no
-    desenvolvimento de software e, atualmente, aprofundando meus conhecimentos em
-    <strong>Python e desenvolvimento Back-end</strong>.
-    
-    <br>
-    <br>
+    <i>def</i> disponivel(self):
+        <i>return</i> <i>True</i>  # trabalho e freelance</pre><p class="apres">Oi! Eu sou o Erik, estudante de Análise e Desenvolvimento de Sistemas, e estou em busca do próximo trabalho na área de TI, em desenvolvimento ou infraestrutura. Já cuidei de redes e servidores, escrevi e fiz manutenção de software e agora estou criando e mantendo meu aplicativo fitness. <b>Vamos conversar?</b></p></div>
+<div class="card"><img id="face" alt="Foto de Erik Dias" src="assets/img/perfil.jpg" style="display:block;width:100%;max-width:360px;aspect-ratio:1;margin:auto;border:1px solid var(--g2)"></div></div></section>
 
-    Minha jornada na tecnologia começou profissionalmente como <strong>estagiário de TI</strong>,
-    onde tive a oportunidade de conhecer de perto a rotina de uma equipe de tecnologia e
-    desenvolver experiência prática na área de infraestrutura. Após o estágio, fui efetivado
-    como profissional de <strong>Infraestrutura de TI</strong>, ampliando meus conhecimentos e
-    responsabilidades no ambiente corporativo.
+<section id="projetos"><h2>PROJETOS</h2><small>// quadros holográficos</small><div class="grid" id="proj"></div></section>
 
-    <br>
-    <br>
+<section id="rede"><h2>REDE DE SKILLS</h2><small>// arraste os nós</small><canvas id="net" aria-label="Skills: Python, Django, MySQL, Git, HTML5, CSS3, JavaScript, Redes, Servidores, Firewall, VPN, CI/CD GitHub, AWS, Azure, Terraform, Inglês, Docker"></canvas></section>
 
-    Antes dessa experiência no setor privado, também atuei na <strong>Infraestrutura de TI do
-    Exército Brasileiro</strong>, experiência que contribuiu para minha formação profissional,
-    disciplina, capacidade de resolver problemas e trabalho em equipe. Durante minha trajetória
-    militar, também atuei como <strong>Cabo Armeiro</strong>, função que exigia responsabilidade,
-    atenção aos detalhes e comprometimento.
+<section id="jornada"><h2>JORNADA</h2><small>// toque para abrir cada registro</small><div class="line">
+<div class="ev"><h3>2017-2024 · Exército Brasileiro</h3><p>Infraestrutura de TI: rede Wi-Fi, endereçamento IP, suporte e página web do quartel em Joomla. Também Cabo Armeiro.</p></div>
+<div class="ev"><h3>03-07/2024 · Estagiário de TI</h3><p>Chamados, cabeamento e pontos RJ-45, backups em servidores locais e manutenção de placas.</p></div>
+<div class="ev"><h3>07/2024-01/2025 · Infraestrutura de TI</h3><p>Arquitetura de rede, roteadores, switches, servidores, firewalls, VPNs e monitoramento.</p></div>
+<div class="ev on"><h3>Agora · Desenvolvimento Back-end</h3><p>Análise e Desenvolvimento de Sistemas (UNINTER, em andamento), Python 3+ Completo (Udemy) e inglês A1 a B1.</p></div></div></section>
 
-    <br>
-    <br>
-
-    Atualmente, estou direcionando minha carreira para o desenvolvimento de software. Tenho
-    estudado <strong>Python, lógica de programação, estruturas de controle e desenvolvimento
-    de aplicações</strong>, além de colocar esse conhecimento em prática através de projetos
-    próprios e exercícios.
-
-    <br>
-    <br>
-
-    Também estou desenvolvendo meu <strong>inglês em nível intermediário</strong>, buscando
-    evoluir continuamente para utilizar a língua em estudos, documentação técnica e no ambiente
-    profissional.
-
-    <br>
-    <br>
-
-    Meu objetivo é continuar evoluindo como desenvolvedor Backend, transformar cada projeto em uma
-    oportunidade de aprendizado e construir, gradualmente, uma carreira sólida na área de
-    tecnologia.
-</p>
-</div>
-<div class="sobre_info">
-    <p><i class="fa-solid fa-calendar-days"></i>Data de Nascimento: 15 Ago 1998</p>
-    <p><i class="fa-sharp fa-solid fa-laptop-code"></i>Disponibilidade para Trabalho e Freelance</p>
-    <p><i class="fa-solid fa-location-dot"></i>Localização: Aparecida de Goiânia, Goiás, Brasil</p>
-    <p><i class="fa-sharp fa-solid fa-globe"></i>Idiomas: Português, Inglês (Intermediário)</p>
-    <p><i class="fa-solid fa-flag"></i>Nacionalidade: Brasileiro</p>
- <p>
-    <i class="fa-solid fa-phone-volume"></i>
-    <a href="https://wa.me/5562982637545" target="_blank">
-        WhatsApp, Acesse Aqui!
-    </a>
-</p>
- <p>
-    <i class="fa-solid fa-envelope"></i>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=erikdiasbardock@gmail.com" target="_blank">
-        E-mail, Acesse Aqui!
-    </a>
-</p>
-</div>
-    </article>
-    </main>
-<section class="services">
-    <div class="sobre_titulo">
-        <h1 id="formacao">Formação</h1>
-        <div aria-label="Ilustração de Botões">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </div>
-
-    <div class="formacao">
-        <ul aria-label="Formações e cursos">
-
-            <li>
-                <i class="fa-sharp fa-solid fa-graduation-cap"></i>
-                <h3>Análise e Desenvolvimento de Sistemas</h3>
-                <p>
-                    <strong>UNINTER</strong><br>
-                    Curso superior em andamento, com foco em desenvolvimento de software,
-                    programação e tecnologia.
-                </p>
-            </li>
-
-            <li>
-                <i class="fa-sharp fa-solid fa-code"></i>
-                <h3>Python 3+ Completo</h3>
-                <p>
-                    <strong>Udemy</strong><br>
-                    Formação em Python com estudos em PySide6, Django, Selenium,
-                    RegEx, Testes, TDD, Programação Orientada a Objetos,
-                    Design Patterns GoF, algoritmos e programação.
-                </p>
-            </li>
-
-            <li>
-                <i class="fa-solid fa-language"></i>
-                <h3>Inglês — A1, A2 e B1</h3>
-                <p>
-                    <strong>UNINTER</strong><br>
-                    Formação em inglês abrangendo os níveis iniciante A1 e A2
-                    e intermediário B1, com foco no desenvolvimento contínuo
-                    da comunicação e compreensão da língua.
-                </p>
-            </li>
-
-        </ul>
-    </div>
-</section>
-    <!--ERIK DIAS DE SOUZA
-RU: 414884-->
-    <div class="Meu_Resumo">
-        <div class="sobre_titulo">
-            <h1 id="portfolio">Experiência</h1>
-            <p> Lugares em que ja trabalhei  </p>
-            <div aria-label="Ilustração de botões">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-        <div class="resumo_simples">
-            <h2 class="experiencia">
-                <i class="fa-solid fa-handshake"></i>EXPERIÊNCIA PROFISSIONAL
-            </h2>
-            <div class="experience_content">
-                <div>
-                <span>2017 - 2024</span>
-                <h3>Infraestrutura de TI — Exército Brasileiro</h3>
-                <p>
-                    Atuação na área de Infraestrutura de TI, realizando manutenção
-                    e configuração da rede Wi-Fi, incluindo configuração de endereçamento
-                    IP para usuários e suporte à infraestrutura de rede.
-                    
-                    <br>
-                    <br>
-
-                    Também atuei na manutenção da página web do quartel utilizando
-                    Joomla, plataforma de código aberto baseada em PHP e banco de dados MySQL.
-                </p>
-            </div>
-
-            <div>
-                <span>03/2024 - 07/2024</span>
-                <h3>Estagiário de TI</h3>
-                <p>
-                    Atendimento de chamados e suporte às demandas cotidianas de TI,
-                    incluindo manutenção e reestruturação de cabeamento de rede e
-                    instalação de pontos RJ-45.
-                    
-                    <br>
-                    <br>
-
-                    Também participei de rotinas de backup em servidores locais dos
-                    setores de Marketing, Financeiro e Comercial, além de manutenção
-                    de placas eletrônicas, substituição de capacitores e reconstrução
-                    de trilhas eletrônicas.
-                </p>
-            </div>
-
-            <div>
-                <span>07/2024 - 01/2025</span>
-                <h3>Infraestrutura de TI</h3>
-                <p>
-                    Após a efetivação, passei a atuar no planejamento da arquitetura
-                    de rede e na instalação e configuração de ativos como roteadores,
-                    switches, servidores e firewalls.
-                    
-                    <br>
-                    <br>
-
-                    Também realizei monitoramento de velocidade, estabilidade e tráfego
-                    da rede, configuração de VPNs e definição de regras de controle
-                    de acesso, buscando prevenir indisponibilidades e identificar
-                    problemas de forma antecipada.
-                </p>
-            </div>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-                </ul>
-            </div>
-        </div>
-        <div class="cursos">
-    <div class="my_skill">
-        <h2>
-            <i class="fa-sharp fa-regular fa-star"></i>
-            HABILIDADES TÉCNICAS
-        </h2>
-
-    <div class="skill_content">
-        <h3>PYTHON</h3>
-        <ul>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-        </ul>
-    </div>
-
-    <div class="skill_content">
-        <h3>MYSQL</h3>
-        <ul>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-        </ul>
-    </div>
-
-    <div class="skill_content">
-        <h3>GIT/GITHUB</h3>
-        <ul>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-        </ul>
-    </div>
-
-    <div class="skill_content">
-        <h3>HTML5</h3>
-        <ul>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-        </ul>
-    </div>
-
-    <div class="skill_content">
-        <h3>CSS3</h3>
-        <ul>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-        </ul>
-    </div>
-
-    <div class="skill_content">
-        <h3>JAVASCRIPT</h3>
-        <ul>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-        </ul>
-    </div>
-</div> 
-    <div class="funfacts">
-        <h2><i class="fa-solid fa-code"></i>CONHECIMENTOS</h2>
-
-        <ul>
-            <li>
-                <i class="fa-brands fa-python"></i>
-                <span>Python</span>
-                <p>Desenvolvimento Back-end</p>
-            </li>
-
-            <li>
-                <i class="fa-solid fa-database"></i>
-                <span>MySQL</span>
-                <p>Banco de Dados</p>
-            </li>
-
-            <li>
-                <i class="fa-brands fa-github"></i>
-                <span>Git / GitHub</span>
-                <p>Versionamento de Código</p>
-            </li>
-
-            <li>
-                <i class="fa-solid fa-network-wired"></i>
-                <span>Infraestrutura</span>
-                <p>Redes e Servidores</p>
-            </li>
-        </ul>
-    </div>
-         </div>
-    </div>
-<!--ERIK DIAS DE SOUZA-->
-    <section class="projects">
-        <div class="sobre_titulo">
-            <h1>Meus Projetos</h1>
-            <p> Projetos desenvolvidos durante minha formação e estudos</p>
-            <div aria-label="Ilustração de botões">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-        <div class="projects_models">
-            <ul aria-label="Navegação entre projetos">
-                <li class="all">Todos</li>
-                <li class="design">Python</li>
-                <li class="graphic">web</li>
-                <li class="website">Estudos</li>
-            </ul>
-        </div>
-```html
-<div class="projects_armazenamento">
-    <ul aria-label="Navegação de projetos">
-
-        <!-- PORTFÓLIO -->
-        <li class="web" id="portfolio">
-            <img src="imgs/portfolio.png"
-                 alt="Portfólio pessoal de Erik Dias">
-
-            <div class="project_info">
-                <h3>Portfólio Pessoal</h3>
-                <p>
-                    Portfólio desenvolvido para apresentar minha trajetória,
-                    experiências, habilidades e projetos na área de tecnologia.
-                </p>
-                <span>HTML5 • CSS3 • JavaScript • Git/GitHub</span>
-
-                <a href="https://github.com/ErikDiasS/Trabalho-de-Portfolio"
-                   target="_blank">
-                    Ver no GitHub
-                </a>
-            </div>
-        </li>
-
-        <!-- CHATBOT -->
-        <li class="python" id="chatbot">
-            <img src="imgs/chatbot.png"
-                 alt="Chatbot para motoristas desenvolvido em Python">
-
-            <div class="project_info">
-                <h3>Chatbot para Motoristas</h3>
-                <p>
-                    Projeto desenvolvido em Python para simular um sistema
-                    de atendimento automatizado, organizando menus,
-                    atendimentos e chamados.
-                </p>
-                <span>Python • JSON • Lógica de programação</span>
-
-                <a href="https://github.com/ErikDiasS/chatbot-motorista"
-                   target="_blank">
-                    Ver no GitHub
-                </a>
-            </div>
-        </li>
-
-        <!-- ESTUDOS -->
-        <li class="estudos" id="estudos">
-            <img src="imgs/estudos.png"
-                 alt="Estudos e projetos de programação">
-
-            <div class="project_info">
-                <h3>Estudos em Python</h3>
-                <p>
-                    Repositório utilizado para registrar minha evolução
-                    nos estudos de Python, lógica de programação e
-                    desenvolvimento de software.
-                </p>
-                <span>Python • Lógica • Programação</span>
-
-                <a href="https://github.com/ErikDiasS/Estudos"
-                   target="_blank">
-                    Ver no GitHub
-                </a>
-            </div>
-        </li>
-
-        <!-- DIAFIT -->
-        <li class="python" id="diafit">
-            <img src="imgs/diafit.png"
-                 alt="Projeto DiaFit em desenvolvimento">
-
-            <div class="project_info">
-                <h3>DiaFit</h3>
-
-                <span class="status_producao">
-                    EM PRODUÇÃO
-                </span>
-
-                <p>
-                    Projeto em desenvolvimento utilizando Python e Django,
-                    criado como aplicação prática para aprofundar meus
-                    conhecimentos em desenvolvimento Back-end.
-                </p>
-
-                <span>Python • Django • MySQL</span>
-
-                <a href="#" target="_blank">
-                    Em desenvolvimento
-                </a>
-            </div>
-        </li>
-
-    </ul>
-</div>
-        <a href="#">INICIO</a>
-    </section>
-    <footer>
-        <div class="sobre_titulo">
-            <h1 id="contato"> Contatos </h1>
-            <p>Me encontre aqui!</p>
-        </div>
-        <nav aria-label="navegação de links sociais">
-            <ul class="footer_sociais">
-                <li><a href="https://www.facebook.com/erik.dias.169" target="_blank"><i class="fa-brands fa-facebook"></a></i></i>
-                <li><a href="https://www.linkedin.com/in/erik-dias-718a95242/" target="_blank"><i class="fa-brands fa-linkedin-in"></a></i></i>
-                <li><a href="https://www.instagram.com/erik_diias/" target="_blank"><i class="fa-brands fa-instagram"></a></i></i>
-                <li><a href="https://github.com/ErikDiasS" target="_blank"><i class="fa-brands fa-github-alt"></a></i></i>
-            </ul>
-        </nav>
-        <p class="footer_comercial">Todos os direitos reservados para Erik Dias &copy;</p>
-    </footer> 
-    <script src="script.js"></script>
-</body>
-
-</html>
+<footer id="contato"><h2>ABRIR CANAL</h2><small>// transmissão direta</small>
+<a class="btn" href="https://wa.me/5562982637545">WHATSAPP</a><a class="btn" href="mailto:erikdiasbardock@gmail.com">E-MAIL</a><a class="btn" href="https://www.linkedin.com/in/erik-dias-718a95242/">LINKEDIN</a><a class="btn" href="https://github.com/ErikDiasS">GITHUB</a><a class="btn" href="curriculo-erik-dias.pdf" download="Curriculo-Erik-Dias.pdf">BAIXAR CURRÍCULO</a></footer>
+<script src="js/pagina.js"></script>
+<script src="js/cena.min.js"></script>
+</body></html>
